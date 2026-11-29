@@ -6,3 +6,6 @@
 - [x] Save `privacy_accepted_at` on registration in Register.tsx / ensureUserRecords
 - [x] Make "Privacy Policy" text link to new /privacy page (route added)
 - [x] Confirm app builds cleanly after wake-up
+- [ ] Add searchable multi-country phone registration while preserving email registration and login
+- [ ] Normalize and validate supported phone numbers, and associate country details with the user account
+- [ ] Verify phone sign-in, existing email sign-in, and mobile registration behavior
