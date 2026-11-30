@@ -1,0 +1,1 @@
+- Keep the shared multi-country phone field reusable so registration and sign-in use the same country list and formatting rules.
