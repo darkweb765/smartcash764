@@ -105,7 +105,7 @@ const Register = () => {
     }
 
     const phoneResult = validatePhoneNumber(country, phone);
-    if (!phoneResult.valid) {
+    if (phoneResult.valid === false) {
       toast({
         title: "Phone number",
         description: phoneResult.reason === "country-required"
