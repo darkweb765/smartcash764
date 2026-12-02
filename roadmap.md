@@ -9,3 +9,8 @@
 - [ ] Add searchable multi-country phone registration while preserving email registration and login
 - [ ] Normalize and validate supported phone numbers, and associate country details with the user account
 - [ ] Verify phone sign-in, existing email sign-in, and mobile registration behavior
+
+## Country-based currency
+- [ ] Save selected country and mapped currency to each new account; load it from the saved profile after sign-in.
+- [ ] Show each user's saved country and currency in the admin user-information report.
+- [ ] Apply exact local reward, purchase, withdrawal, wallet, and service amounts after the user supplies the price schedule; preserve current NGN values until then.
