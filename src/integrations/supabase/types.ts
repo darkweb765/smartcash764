@@ -22,6 +22,7 @@ export type Database = {
           used_at: string | null
           used_by_user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -45,6 +46,7 @@ export type Database = {
           id: string
           table_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type: string
@@ -70,6 +72,7 @@ export type Database = {
           revoked: boolean
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_id: string
           expires_at: string
@@ -111,6 +114,7 @@ export type Database = {
           password_hash: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -141,6 +145,7 @@ export type Database = {
           support_whatsapp: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -166,6 +171,7 @@ export type Database = {
           sender_type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -191,6 +197,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -216,6 +223,7 @@ export type Database = {
           singleton: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           account_name: string
           account_number: string
@@ -248,6 +256,7 @@ export type Database = {
           user_id: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -278,6 +287,7 @@ export type Database = {
           user_id: string
           withdrawal_stage: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -318,6 +328,7 @@ export type Database = {
           username: string
           verified_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -355,6 +366,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -390,6 +402,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -418,6 +431,7 @@ export type Database = {
           user_id: string
           wallet_unlocked: boolean
         }
+        ComputedFields: never
         Insert: {
           balance?: number
           created_at?: string
@@ -444,17 +458,18 @@ export type Database = {
           created_at: string
           id: string
           message: string
-          meta: Json
+          meta: NonNullable<Json>
           read: boolean
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number | null
           created_at?: string
           id?: string
           message: string
-          meta?: Json
+          meta?: NonNullable<Json>
           read?: boolean
           type: string
           user_id: string
@@ -464,7 +479,7 @@ export type Database = {
           created_at?: string
           id?: string
           message?: string
-          meta?: Json
+          meta?: NonNullable<Json>
           read?: boolean
           type?: string
           user_id?: string
@@ -483,6 +498,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_name: string
           account_number: string
@@ -521,7 +537,7 @@ export type Database = {
     }
     Functions: {
       backfill_missing_user_records: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           app_states_created: number
           profiles_created: number
