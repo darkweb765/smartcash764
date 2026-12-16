@@ -9,24 +9,38 @@ export type SupportedCountry = {
   iso2: CountryCode;
   callingCode: string;
   flag: string;
+  currencyCode: SupportedCurrencyCode;
+  currencySymbol: string;
 };
 
+export type SupportedCurrencyCode =
+  | "NGN"
+  | "GHS"
+  | "LRD"
+  | "XOF"
+  | "GNF"
+  | "GMD"
+  | "UGX"
+  | "SLE"
+  | "XAF"
+  | "CDF";
+
 export const SUPPORTED_COUNTRIES: SupportedCountry[] = [
-  { name: "Senegal", iso2: "SN", callingCode: "221", flag: "🇸🇳" },
-  { name: "Côte d'Ivoire", iso2: "CI", callingCode: "225", flag: "🇨🇮" },
-  { name: "Mali", iso2: "ML", callingCode: "223", flag: "🇲🇱" },
-  { name: "Burkina Faso", iso2: "BF", callingCode: "226", flag: "🇧🇫" },
-  { name: "The Gambia", iso2: "GM", callingCode: "220", flag: "🇬🇲" },
-  { name: "Uganda", iso2: "UG", callingCode: "256", flag: "🇺🇬" },
-  { name: "Guinea", iso2: "GN", callingCode: "224", flag: "🇬🇳" },
-  { name: "Sierra Leone", iso2: "SL", callingCode: "232", flag: "🇸🇱" },
-  { name: "Niger", iso2: "NE", callingCode: "227", flag: "🇳🇪" },
-  { name: "Cameroon", iso2: "CM", callingCode: "237", flag: "🇨🇲" },
-  { name: "DR Congo", iso2: "CD", callingCode: "243", flag: "🇨🇩" },
-  { name: "Liberia", iso2: "LR", callingCode: "231", flag: "🇱🇷" },
-  { name: "Ghana", iso2: "GH", callingCode: "233", flag: "🇬🇭" },
-  { name: "Benin Republic", iso2: "BJ", callingCode: "229", flag: "🇧🇯" },
-  { name: "Nigeria", iso2: "NG", callingCode: "234", flag: "🇳🇬" },
+  { name: "Senegal", iso2: "SN", callingCode: "221", flag: "🇸🇳", currencyCode: "XOF", currencySymbol: "CFA" },
+  { name: "Côte d'Ivoire", iso2: "CI", callingCode: "225", flag: "🇨🇮", currencyCode: "XOF", currencySymbol: "CFA" },
+  { name: "Mali", iso2: "ML", callingCode: "223", flag: "🇲🇱", currencyCode: "XOF", currencySymbol: "CFA" },
+  { name: "Burkina Faso", iso2: "BF", callingCode: "226", flag: "🇧🇫", currencyCode: "XOF", currencySymbol: "CFA" },
+  { name: "The Gambia", iso2: "GM", callingCode: "220", flag: "🇬🇲", currencyCode: "GMD", currencySymbol: "D" },
+  { name: "Uganda", iso2: "UG", callingCode: "256", flag: "🇺🇬", currencyCode: "UGX", currencySymbol: "USh" },
+  { name: "Guinea", iso2: "GN", callingCode: "224", flag: "🇬🇳", currencyCode: "GNF", currencySymbol: "FG" },
+  { name: "Sierra Leone", iso2: "SL", callingCode: "232", flag: "🇸🇱", currencyCode: "SLE", currencySymbol: "Le" },
+  { name: "Niger", iso2: "NE", callingCode: "227", flag: "🇳🇪", currencyCode: "XOF", currencySymbol: "CFA" },
+  { name: "Cameroon", iso2: "CM", callingCode: "237", flag: "🇨🇲", currencyCode: "XAF", currencySymbol: "FCFA" },
+  { name: "DR Congo", iso2: "CD", callingCode: "243", flag: "🇨🇩", currencyCode: "CDF", currencySymbol: "FC" },
+  { name: "Liberia", iso2: "LR", callingCode: "231", flag: "🇱🇷", currencyCode: "LRD", currencySymbol: "$" },
+  { name: "Ghana", iso2: "GH", callingCode: "233", flag: "🇬🇭", currencyCode: "GHS", currencySymbol: "GH₵" },
+  { name: "Benin Republic", iso2: "BJ", callingCode: "229", flag: "🇧🇯", currencyCode: "XOF", currencySymbol: "CFA" },
+  { name: "Nigeria", iso2: "NG", callingCode: "234", flag: "🇳🇬", currencyCode: "NGN", currencySymbol: "₦" },
 ];
 
 export type PhoneValidation =
